@@ -1,7 +1,7 @@
 # KCAGNet
 This is our Tensorflow implementation for the paper:
 
-title: Traditional Chinese herb recommendation using an attentive graph network integrating knowledge graphs and co-occurrence relationships
+title: Graph Attention for Symptom-Based Chinese Herb Recom-mendation Using Knowledge and Co-occurrence Graphs
 
 Author: Dr. Jun Tan, Dr. Makhmut Yerlan
 
